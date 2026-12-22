@@ -4,6 +4,7 @@
   "reader_url": "https://wxy11117.github.io/Deep-Learning-and-AI-Agent-Development/",
   "archive_download": "https://github.com/wxy11117/Deep-Learning-and-AI-Agent-Development/releases/download/v2026.11/Deep-Learning-and-AI-Agent-Development-materials-v2026.11.zip",
   "archive_sha256": "10360c7ed9f413d7e179d20661dfa41514bc1bc14a38941e4371f120f64c169d",
+  "checksum_note": "bytes 和 sha256 对应当前仓库文件。与已发布的 v2026.11 资料包不同的文件另列 archive_bytes 和 archive_sha256，供核对原资料包。",
   "files": [
     {
       "package_path": "add_beginner_material.py",
@@ -224,8 +225,10 @@
     {
       "package_path": "build_publication.py",
       "repository_path": "textbook/build_publication.py",
-      "bytes": 6081,
-      "sha256": "302fc2d733360e1d6db47ab943f5c3e5e4099d1e72ac5732e4e71ff5edacc1e7"
+      "bytes": 6143,
+      "sha256": "0bee9e9d997f072a21c243f37c8945999fa731fdc0f261b28a3ab7f9083091fa",
+      "archive_bytes": 6081,
+      "archive_sha256": "302fc2d733360e1d6db47ab943f5c3e5e4099d1e72ac5732e4e71ff5edacc1e7"
     },
     {
       "package_path": "case_study/lungsight/case_tools.py",
@@ -1845,7 +1848,9 @@
       "package_path": "publication/code_license_scope.json",
       "repository_path": "textbook/publication/code_license_scope.json",
       "bytes": 9154,
-      "sha256": "dd6793fc920fec7ec3d7a9abec6ecc85aa526e8386c616e799f497a99113584d"
+      "sha256": "cad651be840fb15a1b7d315bae1a634442e3409d16b6c4b4e03a3df71b486e83",
+      "archive_bytes": 9154,
+      "archive_sha256": "dd6793fc920fec7ec3d7a9abec6ecc85aa526e8386c616e799f497a99113584d"
     },
     {
       "package_path": "publication/licenses/DejaVu-LICENSE.txt",
@@ -1988,8 +1993,10 @@
     {
       "package_path": "vendor/fonts/NotoSerifSC-Regular.ttf",
       "repository_path": "textbook/vendor/fonts/NotoSerifSC-Regular.ttf",
-      "bytes": 534064,
-      "sha256": "073d55435b917b9c3b8abbb189122784cabbd5ef78a27562fbdb97734979e71d"
+      "bytes": 534316,
+      "sha256": "25a45d8906606d795c1b3ef5d7260e329766192074752d04689ed9893124852d",
+      "archive_bytes": 534064,
+      "archive_sha256": "073d55435b917b9c3b8abbb189122784cabbd5ef78a27562fbdb97734979e71d"
     },
     {
       "package_path": "vendor/fonts/README.md",
@@ -2535,7 +2542,9 @@
       "package_path": "交付清单.json",
       "repository_path": "textbook/交付清单.json",
       "bytes": 1812,
-      "sha256": "f00003f92e7f79609ff58d98098e007f03ced8aea1e4b40e0a750525fa2d2c07"
+      "sha256": "f0fd5232c1776da54986df8c6114bf9b370f8f2be8a7314c8a2a0267754719dd",
+      "archive_bytes": 1812,
+      "archive_sha256": "f00003f92e7f79609ff58d98098e007f03ced8aea1e4b40e0a750525fa2d2c07"
     },
     {
       "package_path": "作者与版本信息.md",
@@ -2864,8 +2873,10 @@
     {
       "package_path": "深度学习与AI_Agent开发.md",
       "repository_path": "textbook/深度学习与AI_Agent开发.md",
-      "bytes": 538201,
-      "sha256": "deb2037a55c83a2691594354e380f826f14ecd291bd6ac95414a88a298e1c92a"
+      "bytes": 538264,
+      "sha256": "b54d09e8f1bf470cea074c67aee1af6f2dd11af2a9f81b47f419e92354319510",
+      "archive_bytes": 538201,
+      "archive_sha256": "deb2037a55c83a2691594354e380f826f14ecd291bd6ac95414a88a298e1c92a"
     },
     {
       "package_path": "深度学习与AI_Agent开发_精排版.pdf",
@@ -2876,8 +2887,10 @@
     {
       "package_path": "深度学习与AI_Agent开发_阅读版.html",
       "repository_path": "docs/index.html",
-      "bytes": 15622113,
-      "sha256": "2df923a0a878775cb222dd1b719b2a5ff7e9d0dfa7f1e6f5b5b8af8dc2d08e68"
+      "bytes": 15622511,
+      "sha256": "99daa030ad666f92453856a5ece2f2a1fd2d88e82401b597bbe41d7a2407643d",
+      "archive_bytes": 15622113,
+      "archive_sha256": "2df923a0a878775cb222dd1b719b2a5ff7e9d0dfa7f1e6f5b5b8af8dc2d08e68"
     },
     {
       "package_path": "版本清理记录.json",
@@ -2888,8 +2901,10 @@
     {
       "package_path": "版权页.md",
       "repository_path": "textbook/版权页.md",
-      "bytes": 1725,
-      "sha256": "e41028df153129de5bafd8aa25dd2733ce1946f16cee734a07650299d1e74674"
+      "bytes": 1788,
+      "sha256": "5cb8f4f7674baf7d86a18aaa3d2c4f92e4244f86e19297ffe364606c68360fe9",
+      "archive_bytes": 1725,
+      "archive_sha256": "e41028df153129de5bafd8aa25dd2733ce1946f16cee734a07650299d1e74674"
     },
     {
       "package_path": "示例验证记录.md",

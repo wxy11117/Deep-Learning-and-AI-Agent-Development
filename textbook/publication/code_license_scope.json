@@ -76,7 +76,7 @@
     },
     {
       "path": "build_publication.py",
-      "sha256": "302fc2d733360e1d6db47ab943f5c3e5e4099d1e72ac5732e4e71ff5edacc1e7"
+      "sha256": "0bee9e9d997f072a21c243f37c8945999fa731fdc0f261b28a3ab7f9083091fa"
     },
     {
       "path": "case_study/lungsight/case_tools.py",

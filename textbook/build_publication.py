@@ -49,6 +49,7 @@ copyright='''## 版权与作者信息
 <dl class="publication-facts">
 <dt>作者署名</dt><dd>Violet · Star · Sapphire</dd>
 <dt>版本</dt><dd>2026 年 11 月修订版</dd>
+<dt>作品登记号</dt><dd>国作登字-2026-A-00306424</dd>
 <dt>内容规模</dt><dd>44 章 · 68 组正文图示 · 8 个基础项目</dd>
 <dt>资料形态</dt><dd>PDF、离线阅读版、源稿与项目资料包</dd>
 </dl>
