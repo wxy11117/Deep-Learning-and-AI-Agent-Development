@@ -3,8 +3,7 @@
   "repository_url": "https://github.com/wxy11117/Deep-Learning-and-AI-Agent-Development",
   "reader_url": "https://wxy11117.github.io/Deep-Learning-and-AI-Agent-Development/",
   "archive_download": "https://github.com/wxy11117/Deep-Learning-and-AI-Agent-Development/releases/download/v2026.11/Deep-Learning-and-AI-Agent-Development-materials-v2026.11.zip",
-  "archive_sha256": "10360c7ed9f413d7e179d20661dfa41514bc1bc14a38941e4371f120f64c169d",
-  "checksum_note": "bytes 和 sha256 对应当前仓库文件。与已发布的 v2026.11 资料包不同的文件另列 archive_bytes 和 archive_sha256，供核对原资料包。",
+  "archive_sha256": "7af04f4ddc8628dcd76cdec8bd51423342315e7bafcc7b98877c41a941a5a59a",
   "files": [
     {
       "package_path": "add_beginner_material.py",
@@ -178,7 +177,7 @@
       "package_path": "author_page_check.json",
       "repository_path": "textbook/author_page_check.json",
       "bytes": 627,
-      "sha256": "d68d86f582c0e6cc3ab693973718dbe97e99b28800808fc0e478a0138eff77a5"
+      "sha256": "018ad7168cfd30306c4ce02f59f510089fe46e6aaf784d7a414e2a922246fa16"
     },
     {
       "package_path": "author_revision_check.json",
@@ -226,9 +225,7 @@
       "package_path": "build_publication.py",
       "repository_path": "textbook/build_publication.py",
       "bytes": 6143,
-      "sha256": "0bee9e9d997f072a21c243f37c8945999fa731fdc0f261b28a3ab7f9083091fa",
-      "archive_bytes": 6081,
-      "archive_sha256": "302fc2d733360e1d6db47ab943f5c3e5e4099d1e72ac5732e4e71ff5edacc1e7"
+      "sha256": "0bee9e9d997f072a21c243f37c8945999fa731fdc0f261b28a3ab7f9083091fa"
     },
     {
       "package_path": "case_study/lungsight/case_tools.py",
@@ -1601,8 +1598,8 @@
     {
       "package_path": "final_visual_review.json",
       "repository_path": "textbook/final_visual_review.json",
-      "bytes": 1107,
-      "sha256": "440eadcda8151a1c04fe197b9a1044a83a715cb048daa622d9c9766dd71c20e6"
+      "bytes": 1150,
+      "sha256": "d4811a27b32e51b5b11618535e9c951f7964f3851dbc7e3720a2699702c8238f"
     },
     {
       "package_path": "finalize_final.py",
@@ -1668,7 +1665,7 @@
       "package_path": "pdf_check.json",
       "repository_path": "textbook/pdf_check.json",
       "bytes": 48335,
-      "sha256": "798d76cb3106c0edcb077a6cad643b6e10b42e3b1f582f46d62f1053923ba8ed"
+      "sha256": "c0148955bf394c4b4cffc2c07f7206d5e795a66ad9d30b0917d9a6fd76edab2d"
     },
     {
       "package_path": "polish_final_build.py",
@@ -1848,9 +1845,7 @@
       "package_path": "publication/code_license_scope.json",
       "repository_path": "textbook/publication/code_license_scope.json",
       "bytes": 9154,
-      "sha256": "cad651be840fb15a1b7d315bae1a634442e3409d16b6c4b4e03a3df71b486e83",
-      "archive_bytes": 9154,
-      "archive_sha256": "dd6793fc920fec7ec3d7a9abec6ecc85aa526e8386c616e799f497a99113584d"
+      "sha256": "cad651be840fb15a1b7d315bae1a634442e3409d16b6c4b4e03a3df71b486e83"
     },
     {
       "package_path": "publication/licenses/DejaVu-LICENSE.txt",
@@ -1862,7 +1857,7 @@
       "package_path": "publication/publication_check.json",
       "repository_path": "textbook/publication/publication_check.json",
       "bytes": 1479,
-      "sha256": "309e091317fb18c998e6fda886126f6f0d4fa2cd25543d0202a95890f82174d2"
+      "sha256": "7260998fae3e0065854c8ff3c32957ae14e49b99416cdd1f199f34b039e05284"
     },
     {
       "package_path": "publication/reference_audit.json",
@@ -1994,9 +1989,7 @@
       "package_path": "vendor/fonts/NotoSerifSC-Regular.ttf",
       "repository_path": "textbook/vendor/fonts/NotoSerifSC-Regular.ttf",
       "bytes": 534316,
-      "sha256": "25a45d8906606d795c1b3ef5d7260e329766192074752d04689ed9893124852d",
-      "archive_bytes": 534064,
-      "archive_sha256": "073d55435b917b9c3b8abbb189122784cabbd5ef78a27562fbdb97734979e71d"
+      "sha256": "25a45d8906606d795c1b3ef5d7260e329766192074752d04689ed9893124852d"
     },
     {
       "package_path": "vendor/fonts/README.md",
@@ -2542,15 +2535,13 @@
       "package_path": "交付清单.json",
       "repository_path": "textbook/交付清单.json",
       "bytes": 1812,
-      "sha256": "f0fd5232c1776da54986df8c6114bf9b370f8f2be8a7314c8a2a0267754719dd",
-      "archive_bytes": 1812,
-      "archive_sha256": "f00003f92e7f79609ff58d98098e007f03ced8aea1e4b40e0a750525fa2d2c07"
+      "sha256": "a20bd5160464c08f15ecd826b6d787ebb27718de1854b3017a203b92cd061fd8"
     },
     {
       "package_path": "作者与版本信息.md",
       "repository_path": "textbook/作者与版本信息.md",
-      "bytes": 716,
-      "sha256": "d2f4544e7523fe57c09494df3bab542c6dcee99d8ae11866ad81fc62156df1cf"
+      "bytes": 764,
+      "sha256": "5ad3002cbc5b0c5c1a982d7b69c0fe77747865e0c08ca57387333f28c6231b61"
     },
     {
       "package_path": "作者扉页预览.png",
@@ -2591,8 +2582,8 @@
     {
       "package_path": "教材排版预览.png",
       "repository_path": "docs/assets/layout.png",
-      "bytes": 1333283,
-      "sha256": "d6a844baa892c553d58f33e48285106f88edb1a637cacb51bde274bbe1b6d548"
+      "bytes": 1336881,
+      "sha256": "ad300155527e48aa91c48f80814cd849cd68f15bc91011e93362e6d52036187b"
     },
     {
       "package_path": "数据与引用说明.md",
@@ -2874,23 +2865,19 @@
       "package_path": "深度学习与AI_Agent开发.md",
       "repository_path": "textbook/深度学习与AI_Agent开发.md",
       "bytes": 538264,
-      "sha256": "b54d09e8f1bf470cea074c67aee1af6f2dd11af2a9f81b47f419e92354319510",
-      "archive_bytes": 538201,
-      "archive_sha256": "deb2037a55c83a2691594354e380f826f14ecd291bd6ac95414a88a298e1c92a"
+      "sha256": "b54d09e8f1bf470cea074c67aee1af6f2dd11af2a9f81b47f419e92354319510"
     },
     {
       "package_path": "深度学习与AI_Agent开发_精排版.pdf",
       "repository_path": "docs/book.pdf",
-      "bytes": 11147707,
-      "sha256": "26143783c5a2975434d8bc5567038b8eba3b8334fcbb9424b8bbbebb21c94ecf"
+      "bytes": 11163167,
+      "sha256": "71202663516609c8809a59278a9c1bf7a50450b18dd98d6f2efba03f75a85a96"
     },
     {
       "package_path": "深度学习与AI_Agent开发_阅读版.html",
       "repository_path": "docs/index.html",
       "bytes": 15622511,
-      "sha256": "99daa030ad666f92453856a5ece2f2a1fd2d88e82401b597bbe41d7a2407643d",
-      "archive_bytes": 15622113,
-      "archive_sha256": "2df923a0a878775cb222dd1b719b2a5ff7e9d0dfa7f1e6f5b5b8af8dc2d08e68"
+      "sha256": "99daa030ad666f92453856a5ece2f2a1fd2d88e82401b597bbe41d7a2407643d"
     },
     {
       "package_path": "版本清理记录.json",
@@ -2902,9 +2889,7 @@
       "package_path": "版权页.md",
       "repository_path": "textbook/版权页.md",
       "bytes": 1788,
-      "sha256": "5cb8f4f7674baf7d86a18aaa3d2c4f92e4244f86e19297ffe364606c68360fe9",
-      "archive_bytes": 1725,
-      "archive_sha256": "e41028df153129de5bafd8aa25dd2733ce1946f16cee734a07650299d1e74674"
+      "sha256": "5cb8f4f7674baf7d86a18aaa3d2c4f92e4244f86e19297ffe364606c68360fe9"
     },
     {
       "package_path": "示例验证记录.md",
